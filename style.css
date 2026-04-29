@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    text-decoration: none;
+
+}
+
+body {
+    background-color: #f0f0f0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 350px;
+}
+
+ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+#Home, #Shop, #About, #Contact, footer {
+    padding: 20px 350px !important;
+}
+
+#Home img {
+    width: 300px;
+    height: 300px;
+    border-radius: 25%;
+    margin-left: 50px;
+}
+
+.home-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.home-text {
+    width: 50%;
+    font-size: 20px;
+    margin: 0 auto;
+}
+.game {
+    width: 98%;
+    margin:  0 auto;
+    background-color: white;
+    padding: 10px;
+    border-radius: 15px;
+}
+.game img {
+    border-radius: 15px;
+    width: 100%;
+}
+
+.game h1 {
+    margin-bottom: 10px;
+}
+
+#Shop {
+    text-align: left;
+}
+
+#Shop > h1 {
+    text-align: left;
+    margin-left: 10px;
+}
+
+hr {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+
+#About .card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.shop-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 6px 10px;
+    width: 220px;
+}
+
+.search-icon {
+    margin-right: 8px;
+    font-size: 14px;
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 15px;
+}
+#About {
+    text-align: center;
+}
+footer {
+    text-align: center;
+    padding: 20px 0;
+    border-top: 1px solid #ccc;
+}
+
+.contact-footer h2 {
+    margin-bottom: 10px;
+}
+
+.contact-icons {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    margin-bottom: 15px;
+}
+
+.contact-icons a {
+    font-size: 24px;
+    color: black;
+    text-decoration: none;
+}
+
+.contact-icons a:hover {
+    color: #007bff;
+}
+
+footer p {
+    margin: 0;
+}
